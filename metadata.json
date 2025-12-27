@@ -1,0 +1,5 @@
+{
+  "name": "智能财务助手",
+  "description": "基于 AI 的发票识别与财务整理工具。上传发票自动提取信息、分类支出并导出自定义报表。",
+  "requestFramePermissions": []
+}
